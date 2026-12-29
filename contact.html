@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kyoto Bean Café | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a href="index.html" class="logo">&#9749; Kyoto Bean Café</a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <a href="reservation.html" class="btn-nav">Reserve a Table</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="page-banner" style="background-image: url('images/hero-contact.jpg');">
+      <div class="container">
+        <div class="banner-overlay">
+          <h1>Contact</h1>
+          <p>Get in Touch</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information & Form -->
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <div class="panel">
+            <h2>Our Information</h2>
+            <p class="panel-sub">We would love to welcome you in Kyoto.</p>
+
+            <ul class="info-list">
+              <li>&#128205; 123 Kyoto Street, Kyoto, Japan</li>
+              <li>&#128222; +81 75-123-4567</li>
+              <li>&#9993;&#65039; hello@kyotobean.jp</li>
+              <li>&#128338; Mon &ndash; Sun: 8:00 AM &ndash; 9:00 PM</li>
+            </ul>
+
+            <h3>Follow Us</h3>
+            <div class="social-row">
+              <a href="contact.html" class="social-badge">Facebook</a>
+              <a href="contact.html" class="social-badge">Instagram</a>
+              <a href="contact.html" class="social-badge">YouTube</a>
+              <a href="contact.html" class="social-badge">X</a>
+            </div>
+
+            <div class="map-box">
+              <h3>Location &amp; Map Area</h3>
+              <p>Located in Higashiyama, Kyoto &mdash; a 5-minute walk from Yasaka Pagoda and nearby bus stops.</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Send a Message</h2>
+            <p class="panel-sub">Have a question or feedback? Write to us anytime.</p>
+
+            <form action="#sent" method="get">
+              <div class="form-row">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="Your Name" required>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-email">Your Email</label>
+                <input type="email" id="contact-email" name="email" placeholder="Your Email" required>
+              </div>
+
+              <div class="form-row">
+                <label for="contact-message">Your Message</label>
+                <textarea id="contact-message" name="message" placeholder="Your Message" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-brown btn-full">Send Message</button>
+
+              <div id="sent" class="success-box">
+                Thank you! Your message has been sent (demo confirmation).
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-text">&#9749; Visit us and enjoy a peaceful time at Kyoto Bean Café.</p>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Kyoto Bean Café. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
